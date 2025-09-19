@@ -14,7 +14,7 @@ const MessageConstants = {
     min: 2,
     max: 100,
   },
-  phoneRegex: /^\+?[1-9]\d{1,14}$/,
+  phoneRegex: /^(?:\+375\d{9}|80\d{9})$/,
 };
 
 const messageValidationSchema = z.object({
@@ -27,7 +27,7 @@ const messageValidationSchema = z.object({
       message: `Name cannot exceed ${MessageConstants.nameLength.max} characters`,
     }),
   phone: z.string().regex(MessageConstants.phoneRegex, {
-    message: "enter valid phone number",
+    message: "Enter valid phone number",
   }),
   message: z
     .string()
@@ -102,11 +102,11 @@ export const MessageForm: React.FC<MessageFormProps> = ({
           disabled={loading}
           {...register("phone")}
           className={`message-form__input ${
-            errors.name ? "message-form__input--error" : ""
+            errors.phone ? "message-form__input--error" : ""
           }`}
         />
-        {errors.name && (
-          <span className="message-form__error">{errors.name.message}</span>
+        {errors.phone && (
+          <span className="message-form__error">{errors.phone.message}</span>
         )}
       </div>
       <div className="message-form__group">
@@ -119,11 +119,11 @@ export const MessageForm: React.FC<MessageFormProps> = ({
           disabled={loading}
           {...register("message")}
           className={`message-form__input ${
-            errors.name ? "message-form__input--error" : ""
+            errors.message ? "message-form__input--error" : ""
           }`}
         />
-        {errors.name && (
-          <span className="message-form__error">{errors.name.message}</span>
+        {errors.message && (
+          <span className="message-form__error">{errors.message.message}</span>
         )}
       </div>
 

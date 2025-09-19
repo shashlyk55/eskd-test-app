@@ -9,7 +9,7 @@ export const MessageConstants = {
     min: 2,
     max: 100,
   },
-  phoneRegex: /^\+?[1-9]\d{1,14}$/,
+  phoneRegex: /^(?:\+375\d{9}|80\d{9})$/,
 };
 
 export const messageValidationSchema = z.object({
