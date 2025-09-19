@@ -1,0 +1,24 @@
+.welcome-container h3 {
+  font-size: 4.5rem;
+  color: #667eea;
+  margin-bottom: 30px;
+}
+
+.welcome-container .send-msg-link {
+  flex: 1;
+  padding: 0.875rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.welcome-container .send-msg-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}

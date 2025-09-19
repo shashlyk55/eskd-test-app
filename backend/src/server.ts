@@ -3,8 +3,10 @@ import router from "./routes/message.route";
 import { connectDb } from "./db/db";
 
 const app: Application = express();
-const PORT = 3000;
-const HOST = "localhost";
+const PORT: number = process.env.SERVER_PORT
+  ? parseInt(process.env.SERVER_PORT)
+  : 3000;
+const HOST: string = process.env.SERVER_HOST || "localhost";
 
 app.use(express.json());
 

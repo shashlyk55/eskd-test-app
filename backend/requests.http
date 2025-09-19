@@ -1,4 +1,4 @@
-@baseUrl = http://localhost:3000
+@baseUrl = http://localhost
 
 ### GET
 GET {{baseUrl}}/api/messages
@@ -9,7 +9,7 @@ Content-Type: application/json
 
 {
   "name": "q",
-  "phone": "123",
-  "message": "qwertyuiop",
+  "phone": "123qwe",
+  "message": "q",
   "123": 123
 }

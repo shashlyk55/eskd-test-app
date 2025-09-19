@@ -3,7 +3,7 @@ import { z } from "zod";
 export const MessageConstants = {
   nameLength: {
     min: 2,
-    max: 3,
+    max: 20,
   },
   messageLength: {
     min: 2,

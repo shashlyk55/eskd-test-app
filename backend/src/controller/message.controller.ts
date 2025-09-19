@@ -7,6 +7,7 @@ export class MessageController {
     try {
       const message = await MessageService.create(req.body);
       const messageResponseDto = new MessageResponseDTO(message);
+      console.log(req.body);
 
       return res.status(201).json({
         success: true,
@@ -24,8 +25,6 @@ export class MessageController {
     try {
       const messages = await MessageService.getAll();
       const messageResponseDto = messages.map((m) => new MessageResponseDTO(m));
-      //console.log(messageResponseDto);
-      //console.log(messages);
 
       return res.status(200).json({
         success: true,
